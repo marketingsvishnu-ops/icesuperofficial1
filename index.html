@@ -4,6 +4,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
 <title>ICE SUPER | Official Support</title>
 
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
@@ -18,60 +19,45 @@
 body {
     min-height: 100vh;
     font-family: 'Montserrat', sans-serif;
+
     background:
-    linear-gradient(120deg,rgba(3,12,30,.85),rgba(0,0,0,.50)),
+    linear-gradient(120deg,rgba(3,12,30,.85),rgba(0,0,0,.55)),
     url('https://images.unsplash.com/photo-1540747913346-19e32dc3e97e?q=80&w=2000')
     center/cover fixed no-repeat;
 
     display: flex;
     justify-content: center;
     align-items: center;
-    padding: 40px 20px;
+    padding: 35px 15px;
     overflow-x: hidden;
 }
 
-/* Background Glow */
-
-body::before {
-    content: "";
-    position: fixed;
-    inset: 0;
-    background: radial-gradient(
-        circle at center,
-        transparent 0%,
-        rgba(0,0,0,.4) 100%
-    );
-    pointer-events: none;
-}
-
-/* Main Card */
+/* MAIN CARD */
 
 .main-card {
     position: relative;
     z-index: 2;
     width: 100%;
-    max-width: 620px;
-    padding: 50px 40px;
+    max-width: 680px;
+    padding: 45px 35px;
     text-align: center;
 
-    background: rgba(8,20,40,.78);
+    background: rgba(8,20,40,.80);
     backdrop-filter: blur(18px);
     -webkit-backdrop-filter: blur(18px);
 
     border: 1px solid rgba(255,255,255,.18);
     border-radius: 25px;
 
-    box-shadow:
-    0 25px 80px rgba(0,0,0,.5),
-    inset 0 1px rgba(255,255,255,.15);
+    box-shadow: 0 25px 80px rgba(0,0,0,.5);
 
-    animation: appear .9s ease;
+    animation: appear .8s ease;
 }
 
 @keyframes appear {
     from {
         opacity: 0;
-        transform: translateY(30px);
+        transform: translateY(25px);
     }
     to {
         opacity: 1;
@@ -79,7 +65,7 @@ body::before {
     }
 }
 
-/* Brand */
+/* LOGO */
 
 .brand {
     font-size: 55px;
@@ -94,15 +80,17 @@ body::before {
 }
 
 .brand-line {
-    width: 80px;
+    width: 85px;
     height: 4px;
     margin: 15px auto 25px;
     background: linear-gradient(90deg,#ffc400,#fff);
     border-radius: 10px;
 }
 
+/* CONTENT */
+
 h1 {
-    font-size: 32px;
+    font-size: 30px;
     font-weight: 800;
     color: #fff;
     margin-bottom: 15px;
@@ -112,11 +100,11 @@ h1 {
     font-size: 14px;
     line-height: 1.9;
     color: #d5dce8;
-    max-width: 470px;
+    max-width: 500px;
     margin: auto;
 }
 
-/* Features */
+/* FEATURES */
 
 .features {
     display: grid;
@@ -148,23 +136,32 @@ h1 {
     margin-bottom: 8px;
 }
 
-/* WhatsApp Button */
+/* WHATSAPP + MASTER BADGE ROW */
 
-.whatsapp-btn {
+.action-row {
     display: flex;
     justify-content: center;
     align-items: center;
-    gap: 12px;
+    gap: 14px;
+    flex-wrap: wrap;
+    margin-top: 32px;
+}
 
-    width: 100%;
-    max-width: 350px;
-    margin: 32px auto 0;
-    padding: 18px 20px;
+/* WHATSAPP BUTTON */
+
+.whatsapp-btn {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+
+    padding: 17px 22px;
 
     background: linear-gradient(135deg,#25D366,#08a94e);
     color: #fff;
     text-decoration: none;
-    font-size: 16px;
+
+    font-size: 14px;
     font-weight: 800;
 
     border-radius: 50px;
@@ -173,112 +170,85 @@ h1 {
 }
 
 .whatsapp-btn:hover {
-    transform: translateY(-4px) scale(1.02);
+    transform: translateY(-4px);
+    background: #128C7E;
     box-shadow: 0 12px 35px rgba(37,211,102,.5);
-    background: #20bd5a;
 }
 
 .whatsapp-icon {
-    font-size: 25px;
+    font-size: 22px;
 }
+
+/* BLINKING MASTER BADGE */
+
+.master-badge {
+    background: linear-gradient(135deg,#ffc400,#ff8c00);
+    color: #111;
+
+    padding: 12px 15px;
+    border-radius: 12px;
+
+    font-size: 10px;
+    font-weight: 900;
+    line-height: 1.7;
+    text-align: center;
+
+    border: 1px solid #ffe69a;
+    box-shadow: 0 0 15px rgba(255,196,0,.5);
+
+    animation: badgeBlink 1.2s infinite;
+}
+
+@keyframes badgeBlink {
+    0%,100% {
+        opacity: 1;
+        box-shadow: 0 0 15px rgba(255,196,0,.7);
+    }
+    50% {
+        opacity: .65;
+        box-shadow: 0 0 3px rgba(255,196,0,.2);
+    }
+}
+
+/* FOOTER */
 
 .note {
     color: #aab6c8;
     font-size: 11px;
-    margin-top: 20px;
+    margin-top: 22px;
     line-height: 1.7;
 }
 
-/* Side Highlight */
-
-.side-badge {
-    position: fixed;
-    z-index: 5;
-    right: 22px;
-    top: 50%;
-    transform: translateY(-50%);
-
-    width: 180px;
-    padding: 20px 12px;
-
-    text-align: center;
-    border-radius: 15px;
-
-    background: linear-gradient(145deg,#ffc400,#ff8c00);
-    color: #111;
-
-    border: 2px solid rgba(255,255,255,.7);
-    box-shadow: 0 0 20px rgba(255,196,0,.45);
-
-    animation: glow 1.8s infinite ease-in-out;
-}
-
-.side-badge .star {
-    font-size: 22px;
-}
-
-.side-badge h3 {
-    font-size: 13px;
-    font-weight: 900;
-    line-height: 1.6;
-    margin-top: 7px;
-}
-
-.side-badge p {
-    font-size: 10px;
-    font-weight: 700;
-    margin-top: 7px;
-}
-
-@keyframes glow {
-    0%,100% {
-        box-shadow: 0 0 12px rgba(255,196,0,.3);
-    }
-    50% {
-        box-shadow: 0 0 30px rgba(255,196,0,.85);
-    }
-}
-
-/* Footer */
-
 .footer {
     color: rgba(255,255,255,.65);
-    font-size: 11px;
-    margin-top: 28px;
+    font-size: 10px;
+    margin-top: 25px;
     letter-spacing: 1px;
 }
 
-/* Mobile */
+/* MOBILE RESPONSIVE */
 
-@media(max-width: 850px) {
-    .side-badge {
-        position: relative;
-        top: auto;
-        right: auto;
-        transform: none;
-        width: 100%;
-        max-width: 300px;
-        margin: 0 auto 20px;
-        padding: 12px;
-    }
+@media(max-width:600px) {
 
     body {
-        flex-direction: column;
         background-attachment: scroll;
+        padding: 25px 12px;
     }
-}
 
-@media(max-width: 480px) {
     .main-card {
-        padding: 35px 20px;
+        padding: 35px 18px;
     }
 
     .brand {
-        font-size: 43px;
+        font-size: 42px;
     }
 
     h1 {
-        font-size: 25px;
+        font-size: 24px;
+    }
+
+    .subtitle {
+        font-size: 13px;
     }
 
     .features {
@@ -290,31 +260,39 @@ h1 {
         font-size: 11px;
     }
 
+    .action-row {
+        gap: 12px;
+    }
+
     .whatsapp-btn {
-        font-size: 14px;
+        width: 100%;
+        font-size: 13px;
+        padding: 16px 10px;
+    }
+
+    .master-badge {
+        width: 100%;
+        max-width: 240px;
+        padding: 12px;
+        font-size: 11px;
     }
 }
+
 </style>
 </head>
 
 <body>
 
-<!-- MASTER / WHITE LABEL BADGE -->
-
-<div class="side-badge">
-    <div class="star">★ ★ ★</div>
-    <h3>MASTER AVAILABLE<br>&<br>WHITE LABEL AVAILABLE</h3>
-    <p>CONTACT OUR TEAM</p>
-</div>
-
-<!-- MAIN CONTENT -->
-
 <main class="main-card">
 
-    <div class="brand">ICE <span>SUPER</span></div>
+    <!-- BRAND -->
+    <div class="brand">
+        ICE <span>SUPER</span>
+    </div>
 
     <div class="brand-line"></div>
 
+    <!-- HEADING -->
     <h1>Welcome to ICE SUPER</h1>
 
     <p class="subtitle">
@@ -325,7 +303,6 @@ h1 {
     </p>
 
     <!-- FEATURES -->
-
     <div class="features">
 
         <div class="feature">
@@ -350,22 +327,36 @@ h1 {
 
     </div>
 
-    <!-- WHATSAPP CONNECT -->
+    <!-- WHATSAPP BUTTON + BADGE -->
 
-    <a href="https://wa.link/icesuper1"
-       class="whatsapp-btn"
-       target="_blank"
-       rel="noopener noreferrer">
+    <div class="action-row">
 
-       <span class="whatsapp-icon">☏</span>
-       CONNECT WITH US ON WHATSAPP
+        <a href="https://wa.link/icesuper1"
+           class="whatsapp-btn"
+           target="_blank"
+           rel="noopener noreferrer">
 
-    </a>
+            <span class="whatsapp-icon">💬</span>
+            CONNECT ON WHATSAPP
+
+        </a>
+
+        <div class="master-badge">
+            ★ MASTER AVAILABLE ★
+            <br>
+            WHITE LABEL AVAILABLE
+        </div>
+
+    </div>
+
+    <!-- SUPPORT TEXT -->
 
     <p class="note">
-        Have questions? Our team is available to
-        assist you with information about our services.
+        Have questions? Connect with our team
+        directly on WhatsApp for more information.
     </p>
+
+    <!-- FOOTER -->
 
     <div class="footer">
         © 2026 ICE SUPER | ALL RIGHTS RESERVED
