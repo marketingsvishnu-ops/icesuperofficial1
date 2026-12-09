@@ -1,92 +1,153 @@
+```html
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>directsupport Support</title>
+<title>ICE SUPER Support</title>
 
 <style>
-*{
-    margin:0;
-    padding:0;
-    box-sizing:border-box;
-    font-family:Arial,sans-serif;
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
 }
 
-body{
-    height:100vh;
-    display:flex;
-    align-items:center;
-    justify-content:center;
-    background:url('https://images.unsplash.com/photo-1540747913346-19e32dc3e97e?q=80&w=1600') center center/cover no-repeat;
+body {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 30px 15px;
+    background:
+    linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,.65)),
+    url('https://images.unsplash.com/photo-1540747913346-19e32dc3e97e?q=80&w=1600')
+    center center/cover no-repeat fixed;
 }
 
-.overlay{
-    position:fixed;
-    inset:0;
-    background:rgba(0,0,0,.65);
+.overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,.15);
 }
 
-.card{
-    position:relative;
-    z-index:2;
-    width:90%;
-    max-width:520px;
-    background:rgba(255,255,255,.08);
-    backdrop-filter:blur(10px);
-    border-radius:24px;
-    padding:30px;
-    text-align:center;
-    color:#fff;
-    border:1px solid rgba(255,255,255,.15);
+.card {
+    position: relative;
+    z-index: 2;
+    width: 90%;
+    max-width: 520px;
+    background: rgba(255,255,255,.10);
+    backdrop-filter: blur(12px);
+    border-radius: 24px;
+    padding: 35px 30px;
+    text-align: center;
+    color: #fff;
+    border: 1px solid rgba(255,255,255,.2);
+    box-shadow: 0 10px 40px rgba(0,0,0,.35);
 }
 
-.logo{
-    font-size:42px;
-    font-weight:900;
-    color:#ffc400;
-    margin-bottom:15px;
-    letter-spacing:2px;
+.logo {
+    font-size: 48px;
+    font-weight: 900;
+    color: #ffc400;
+    margin-bottom: 15px;
+    letter-spacing: 3px;
+    text-shadow: 0 0 15px rgba(255,196,0,.5);
 }
 
-h1{
-    margin-bottom:15px;
-    font-size:30px;
+h1 {
+    margin-bottom: 15px;
+    font-size: 30px;
 }
 
-p{
-    line-height:1.7;
-    color:#e5e5e5;
+p {
+    line-height: 1.7;
+    color: #eee;
 }
 
-.btn{
-    display:inline-block;
-    margin-top:25px;
-    padding:16px 30px;
-    background:#ffc400;
-    color:#111;
-    text-decoration:none;
-    border-radius:50px;
-    font-size:18px;
-    font-weight:bold;
-    transition:.3s;
+.btn {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 16px 30px;
+    background: #25D366;
+    color: white;
+    text-decoration: none;
+    border-radius: 50px;
+    font-size: 18px;
+    font-weight: bold;
+    transition: .3s;
+    box-shadow: 0 5px 20px rgba(37,211,102,.3);
 }
 
-.btn:hover{
-    background:#e0ad00;
-    transform:scale(1.05);
+.btn:hover {
+    background: #128C7E;
+    transform: scale(1.06);
 }
 
-.features{
-    margin-top:25px;
-    text-align:left;
+.features {
+    margin-top: 25px;
+    text-align: left;
 }
 
-.features div{
-    background:rgba(255,255,255,.08);
-    padding:12px;
-    margin-bottom:10px;
-    border-radius:12px;
+.features div {
+    background: rgba(255,255,255,.10);
+    padding: 13px;
+    margin-bottom: 10px;
+    border-radius: 12px;
+}
+
+/* MASTER & WHITE LABEL HIGHLIGHT */
+
+.side-highlight {
+    position: fixed;
+    z-index: 10;
+    right: 15px;
+    top: 35%;
+    background: linear-gradient(135deg,#ffc400,#ff7b00);
+    color: #111;
+    padding: 15px 18px;
+    border-radius: 12px;
+    font-weight: 900;
+    font-size: 13px;
+    text-align: center;
+    line-height: 1.6;
+    box-shadow: 0 0 18px rgba(255,196,0,.5);
+    animation: blink 1.3s infinite;
+}
+
+@keyframes blink {
+    0%,100% {
+        opacity: 1;
+        transform: scale(1);
+    }
+    50% {
+        opacity: .65;
+        transform: scale(1.04);
+    }
+}
+
+@media(max-width:600px) {
+    .card {
+        padding: 28px 20px;
+    }
+
+    h1 {
+        font-size: 25px;
+    }
+
+    .side-highlight {
+        position: relative;
+        top: auto;
+        right: auto;
+        margin: 0 auto 20px;
+        width: fit-content;
+    }
+
+    body {
+        flex-direction: column;
+        background-attachment: scroll;
+    }
 }
 </style>
 </head>
@@ -95,26 +156,42 @@ p{
 
 <div class="overlay"></div>
 
+<!-- Side Highlight -->
+<div class="side-highlight">
+    ★ MASTER AVAILABLE ★<br>
+    ★ WHITE LABEL AVAILABLE ★
+</div>
+
+<!-- Main Landing Page -->
 <div class="card">
 
-<div class="logo">ICE</div>
+    <div class="logo">ICE SUPER</div>
 
-<h1>Welcome to ICE</h1>
+    <h1>Welcome to ICE SUPER</h1>
 
-<p>
-A clean and simple landing page for updates, guidance, and easy access to information.
-</p>
+    <p>
+        A clean and simple destination for updates,
+        guidance, and easy access to information.
+        Connect with our team for assistance.
+    </p>
 
-<a class="btn" href="#features">Learn More</a>
+    <!-- WhatsApp Connect -->
+    <a class="btn"
+       href="https://wa.link/icesuper1"
+       target="_blank"
+       rel="noopener noreferrer">
+       💬 Learn More on WhatsApp
+    </a>
 
-<div class="features" id="features">
-    <div>✅ Fast Support</div>
-    <div>✅ Easy Assistance</div>
-    <div>✅ Community Updates</div>
-    <div>✅ User Guidance</div>
-</div>
+    <div class="features">
+        <div>✅ Fast Support</div>
+        <div>✅ Easy Assistance</div>
+        <div>✅ Community Updates</div>
+        <div>✅ User Guidance</div>
+    </div>
 
 </div>
 
 </body>
 </html>
+```
