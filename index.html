@@ -65,7 +65,7 @@ body {
     }
 }
 
-/* LOGO */
+/* BRAND */
 
 .brand {
     font-size: 55px;
@@ -136,7 +136,7 @@ h1 {
     margin-bottom: 8px;
 }
 
-/* WHATSAPP + MASTER BADGE ROW */
+/* ACTION ROW */
 
 .action-row {
     display: flex;
@@ -179,9 +179,11 @@ h1 {
     font-size: 22px;
 }
 
-/* BLINKING MASTER BADGE */
+/* CLICKABLE MASTER BADGE */
 
 .master-badge {
+    display: inline-block;
+
     background: linear-gradient(135deg,#ffc400,#ff8c00);
     color: #111;
 
@@ -193,10 +195,18 @@ h1 {
     line-height: 1.7;
     text-align: center;
 
+    text-decoration: none;
+
     border: 1px solid #ffe69a;
     box-shadow: 0 0 15px rgba(255,196,0,.5);
 
     animation: badgeBlink 1.2s infinite;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.master-badge:hover {
+    transform: scale(1.05);
 }
 
 @keyframes badgeBlink {
@@ -327,10 +337,11 @@ h1 {
 
     </div>
 
-    <!-- WHATSAPP BUTTON + BADGE -->
+    <!-- WHATSAPP + MASTER BADGE -->
 
     <div class="action-row">
 
+        <!-- WHATSAPP BUTTON -->
         <a href="https://wa.link/icesuper1"
            class="whatsapp-btn"
            target="_blank"
@@ -341,11 +352,17 @@ h1 {
 
         </a>
 
-        <div class="master-badge">
+        <!-- CLICKABLE MASTER BADGE -->
+        <a href="https://wa.link/icesuper1"
+           class="master-badge"
+           target="_blank"
+           rel="noopener noreferrer">
+
             ★ MASTER AVAILABLE ★
             <br>
             WHITE LABEL AVAILABLE
-        </div>
+
+        </a>
 
     </div>
 
